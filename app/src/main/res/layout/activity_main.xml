@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#364B6D">
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 네이티브 스플래시 -->
+    <LinearLayout
+        android:id="@+id/splashView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#364B6D"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="현명한 소비, 쉬운 관리"
+            android:textColor="#A8B8D0"
+            android:textSize="15sp"
+            android:layout_marginBottom="48dp" />
+
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="78dp"
+            android:src="@drawable/ic_wallet"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="마이가계부"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <!-- 하단 로딩바 -->
+        <FrameLayout
+            android:layout_width="180dp"
+            android:layout_height="4dp"
+            android:layout_marginTop="80dp"
+            android:background="#33FFFFFF">
+
+            <View
+                android:id="@+id/splashBar"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:background="#FFFFFF" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</FrameLayout>
