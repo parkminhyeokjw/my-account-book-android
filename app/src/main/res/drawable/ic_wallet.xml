@@ -1,29 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="90dp"
-    android:height="78dp"
-    android:viewportWidth="90"
-    android:viewportHeight="78">
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
 
-    <!-- 지갑 몸통 -->
     <path
-        android:pathData="M12,14 L78,14 Q90,14 90,26 L90,66 Q90,78 78,78 L12,78 Q0,78 0,66 L0,26 Q0,14 12,14 Z"
-        android:fillColor="#FFFFFF" />
-
-    <!-- 지갑 윗부분 (플랩) -->
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M21,12V7H5a2,2 0 0,1 0,-4h14v4"/>
     <path
-        android:pathData="M6,0 L72,0 Q80,0 80,8 L80,20 L6,20 Q0,20 0,14 L0,6 Q0,0 6,0 Z"
-        android:fillColor="#FFFFFFBF" />
-
-    <!-- 카드 포켓 -->
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M3,5v14a2,2 0 0,0 2,2h16v-5"/>
     <path
-        android:pathData="M52,34 L86,34 Q90,34 90,38 L90,56 Q90,60 86,60 L52,60 Q48,60 48,56 L48,38 Q48,34 52,34 Z"
-        android:fillColor="#364B6D"
-        android:fillAlpha="0.25" />
-
-    <!-- 동전 -->
-    <path
-        android:pathData="M64,42 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
-        android:fillColor="#FFFFFF" />
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18,12a2,2 0 0,0 0,4h4v-4Z"/>
 
 </vector>

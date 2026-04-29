@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 뒷 카드 -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M43,22 H58 Q60,22 60,25 V38 H41 V25 Q41,22 43,22 Z"/>
+
+    <!-- 앞 카드 -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M35,20 H50 Q52,20 52,23 V36 H33 V23 Q33,20 35,20 Z"/>
+
+    <!-- 지갑 실루엣 (흰색) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,84 Q20,88 24,88 H82 Q86,88 86,84 V44 Q86,38 82,38 H50 C47,38 42,34 38,30 C35,26 29,23 25,24 C21,24 20,28 20,37 Z"/>
+
+    <!-- 노란 클래스프 -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M81,53 H85 Q90,53 90,58 V67 Q90,72 85,72 H81 Q76,72 76,67 V58 Q76,53 81,53 Z"/>
+
+    <!-- 클래스프 흰 원 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M83,57 A4.5,4.5 0 1,1 83,66 A4.5,4.5 0 1,1 83,57 Z"/>
+
+</vector>
